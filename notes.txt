@@ -14,8 +14,9 @@ https://michellehamel-ts.ca/
 - (fait) Mettre une virgule après le nom.
 - (fait) Est-ce qu'on veut un lien "Prendre rendez-vous" qui te dirige vers les contacts? Mettre un lien Rendez-vous à côté de contact.
 - (fait) Enlever honoraires de services et honoraires
-- Mettre le fichier pdf visible tout de suite et lui trouver un titre, le mettre en dessous du texte de intervention psychosociale.
-- Voir si je peux mettre les titres en bleu.
+- (fait) Mettre le fichier pdf visible tout de suite, le mettre en dessous du texte de intervention psychosociale.
+- (fait) Voir si je peux mettre les titres en bleu.
+- Trouver et mettre un titre pour le fichier PDF
 - (pas trouvé sur le net, demander à mon père) Mettre des images de la Mauricie pour rendre ça plus Localisé.
 - Pour l'instant ça se comporte bizarrement quand on Refresh, je vais arranger ça
 - Utiliser le lien que Michelle m'a envoyé pour déployer le site
@@ -27,7 +28,8 @@ Questions:
 - Demander si je met un titre au dessus de Individuel, Couple, Famille. Problematique adressee
 - Demander à quels endroits je veux des titres.
 - Est-ce que j'espace plus les éléments? Oui, aux endroits où c'est tassé.
-- Déplacer nippet en dessous de thérapie psychosociale ... 
+- Déplacer Titre, deux petites phrases au sessus du pdf et pdf en dessous de thérapie psychosociale ... 
+- Michelle m'a montré comment elle voulais le site, pareil comme sur le modèle montré
 
 
 
